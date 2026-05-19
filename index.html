@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A&G Engineering PLC — Industrial Metal Works Ethiopia</title>
+  <meta name="description" content="A&G Engineering PLC — Ethiopia's premier industrial metal works company. Welding, fabrication, steel structures, gates, doors, and construction metalwork."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- CANVAS SPARK BACKGROUND -->
+  <canvas id="sparksCanvas"></canvas>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-ag">A<span class="logo-amp">&amp;</span>G</span>
+        <span class="logo-text">ENGINEERING</span>
+        <span class="logo-plc">PLC</span>
+        <span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">
+        <span>Get Quote</span>
+        <i class="fas fa-bolt"></i>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img 
+        src="https://images.unsplash.com/photo-1565803974275-dccd2f933cbb?w=1920&q=85&auto=format&fit=crop"
+        alt="Industrial Welding" 
+        class="hero-bg-img"
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="tag-dot"></span>
+        <span>Ethiopia's Industrial Metal Authority</span>
+      </div>
+
+      <h1 class="hero-title reveal-up delay-1">
+        <span class="title-line">FORGED IN</span>
+        <span class="title-line title-accent">STEEL.</span>
+        <span class="title-line">BUILT TO</span>
+        <span class="title-line title-accent-2">LAST.</span>
+      </h1>
+
+      <p class="hero-sub reveal-up delay-2">
+        Precision engineering. Industrial fabrication. Metal structures that define Ethiopia's skyline.<br/>
+        <span class="mono-text">// Since 2005 · Addis Ababa, Ethiopia</span>
+      </p>
+
+      <div class="hero-btns reveal-up delay-3">
+        <a href="#projects" class="btn-primary">
+          <span>View Our Work</span>
+          <i class="fas fa-arrow-right"></i>
+          <div class="btn-spark"></div>
+        </a>
+        <a href="#contact" class="btn-outline">
+          <span>Start a Project</span>
+          <i class="fas fa-bolt"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat-item">
+          <span class="stat-num" data-target="500">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="18">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="120">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Expert Engineers</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>METAL FABRICATION</span><span class="sep">◈</span>
+      <span>STEEL STRUCTURES</span><span class="sep">◈</span>
+      <span>PRECISION WELDING</span><span class="sep">◈</span>
+      <span>INDUSTRIAL GATES</span><span class="sep">◈</span>
+      <span>CONSTRUCTION METALWORK</span><span class="sep">◈</span>
+      <span>CUSTOM FABRICATION</span><span class="sep">◈</span>
+      <span>METAL DOORS</span><span class="sep">◈</span>
+      <span>STRUCTURAL STEEL</span><span class="sep">◈</span>
+      <span>METAL FABRICATION</span><span class="sep">◈</span>
+      <span>STEEL STRUCTURES</span><span class="sep">◈</span>
+      <span>PRECISION WELDING</span><span class="sep">◈</span>
+      <span>INDUSTRIAL GATES</span><span class="sep">◈</span>
+      <span>CONSTRUCTION METALWORK</span><span class="sep">◈</span>
+      <span>CUSTOM FABRICATION</span><span class="sep">◈</span>
+      <span>METAL DOORS</span><span class="sep">◈</span>
+      <span>STRUCTURAL STEEL</span><span class="sep">◈</span>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="services section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag mono-text">// 01 — CAPABILITIES</span>
+        <h2 class="section-title">What We <span class="text-accent">Forge</span></h2>
+        <p class="section-sub">End-to-end industrial metalwork solutions — from raw steel to finished structures.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal-left delay-1" data-index="01">
+          <div class="card-icon-wrap">
+            <i class="fas fa-fire-flame-curved card-icon"></i>
+          </div>
+          <div class="card-glow"></div>
+          <span class="card-num">01</span>
+          <h3>Precision Welding</h3>
+          <p>MIG, TIG, and arc welding services with master-level precision. Industrial and structural grade joints for any application.</p>
+          <ul class="card-list">
+            <li><i class="fas fa-check-circle"></i> MIG / TIG / Arc Welding</li>
+            <li><i class="fas fa-check-circle"></i> High-pressure vessel welding</li>
+            <li><i class="fas fa-check-circle"></i> Structural joint fabrication</li>
+          </ul>
+          <a href="#contact" class="card-link">Inquire <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-2" data-index="02">
+          <div class="card-icon-wrap">
+            <i class="fas fa-industry card-icon"></i>
+          </div>
+          <div class="card-glow"></div>
+          <span class="card-num">02</span>
+          <h3>Metal Fabrication</h3>
+          <p>Custom metal fabrication for industrial, commercial, and residential projects. From concept sketches to finished product.</p>
+          <ul class="card-list">
+            <li><i class="fas fa-check-circle"></i> Sheet metal forming</li>
+            <li><i class="fas fa-check-circle"></i> CNC plasma cutting</li>
+            <li><i class="fas fa-check-circle"></i> Custom brackets & fixtures</li>
+          </ul>
+          <a href="#contact" class="card-link">Inquire <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-right delay-3" data-index="03">
+          <div class="card-icon-wrap">
+            <i class="fas fa-building card-icon"></i>
+          </div>
+          <div class="card-glow"></div>
+          <span class="card-num">03</span>
+          <h3>Steel Structures</h3>
+          <p>Heavy-duty structural steel frameworks for warehouses, industrial buildings, bridges, and construction projects across Ethiopia.</p>
+          <ul class="card-list">
+            <li><i class="fas fa-check-circle"></i> Warehouse steel frames</li>
+            <li><i class="fas fa-check-circle"></i> Roofing structures</li>
+            <li><i class="fas fa-check-circle"></i> Industrial platforms</li>
+          </ul>
+          <a href="#contact" class="card-link">Inquire <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-left delay-2" data-index="04">
+          <div class="card-icon-wrap">
+            <i class="fas fa-door-open card-icon"></i>
+          </div>
+          <div class="card-glow"></div>
+          <span class="card-num">04</span>
+          <h3>Gates &amp; Doors</h3>
+          <p>Premium security gates and metal doors — sliding, swing, automatic, or manual. Elegant design meets industrial strength.</p>
+          <ul class="card-list">
+            <li><i class="fas fa-check-circle"></i> Industrial security gates</li>
+            <li><i class="fas fa-check-circle"></i> Ornamental metal doors</li>
+            <li><i class="fas fa-check-circle"></i> Automated sliding gates</li>
+          </ul>
+          <a href="#contact" class="card-link">Inquire <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-3" data-index="05">
+          <div class="card-icon-wrap">
+            <i class="fas fa-helmet-safety card-icon"></i>
+          </div>
+          <div class="card-glow"></div>
+          <span class="card-num">05</span>
+          <h3>Construction Metalwork</h3>
+          <p>Rebar bending, formwork, staircase fabrication, handrails, and all construction-phase metalwork delivered on schedule.</p>
+          <ul class="card-list">
+            <li><i class="fas fa-check-circle"></i> Staircases & handrails</li>
+            <li><i class="fas fa-check-circle"></i> Rebar & formwork</li>
+            <li><i class="fas fa-check-circle"></i> Window grills & frames</li>
+          </ul>
+          <a href="#contact" class="card-link">Inquire <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-right delay-4" data-index="06">
+          <div class="card-icon-wrap">
+            <i class="fas fa-drafting-compass card-icon"></i>
+          </div>
+          <div class="card-glow"></div>
+          <span class="card-num">06</span>
+          <h3>Custom Design &amp; Install</h3>
+          <p>In-house design team creates bespoke metalwork solutions. Full turnkey service from engineering drawings to on-site installation.</p>
+          <ul class="card-list">
+            <li><i class="fas fa-check-circle"></i> CAD engineering drawings</li>
+            <li><i class="fas fa-check-circle"></i> Prototype fabrication</li>
+            <li><i class="fas fa-check-circle"></i> On-site installation</li>
+          </ul>
+          <a href="#contact" class="card-link">Inquire <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visuals reveal-left">
+          <div class="about-img-main">
+            <img 
+              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=85&auto=format&fit=crop"
+              alt="Metal Fabrication Workshop"
+            />
+            <div class="img-badge">
+              <span class="badge-num">18+</span>
+              <span class="badge-text">Years of<br/>Excellence</span>
+            </div>
+          </div>
+          <div class="about-img-secondary">
+            <img 
+              src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=80&auto=format&fit=crop"
+              alt="Steel Welding Sparks"
+            />
+          </div>
+          <div class="about-img-tertiary">
+            <img
+              src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80&auto=format&fit=crop"
+              alt="Industrial Engineering"
+            />
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <span class="section-tag mono-text">// 02 — ABOUT US</span>
+          <h2 class="section-title">Forging Ethiopia's<br/><span class="text-accent">Industrial Future</span></h2>
+          <p class="about-desc">
+            A &amp; G Engineering PLC was established with one mission: to bring world-class metalwork precision to Ethiopian industry. From a single workshop in Addis Ababa, we have grown into one of Ethiopia's most trusted industrial engineering companies.
+          </p>
+          <p class="about-desc">
+            Our team of certified engineers and master welders deliver structures and fabrications that meet international standards — on time, within budget, built to outlast generations.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <i class="fas fa-shield-halved"></i>
+              <div>
+                <h4>ISO-Standard Quality</h4>
+                <p>Every weld, every cut, every joint inspected to international standards.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <i class="fas fa-clock-rotate-left"></i>
+              <div>
+                <h4>On-Time Delivery</h4>
+                <p>We treat your deadlines as our own. 98% on-time project completion.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <i class="fas fa-users-gear"></i>
+              <div>
+                <h4>Expert Team</h4>
+                <p>120+ engineers, welders and fabricators with decades of combined experience.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary">
+            <span>Work With Us</span>
+            <i class="fas fa-arrow-right"></i>
+            <div class="btn-spark"></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag mono-text">// 03 — PORTFOLIO</span>
+        <h2 class="section-title">Built by <span class="text-accent">A&amp;G</span></h2>
+        <p class="section-sub">A selection of landmark projects delivered across Ethiopia.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up delay-1 card-featured">
+          <div class="project-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=900&q=85&auto=format&fit=crop"
+              alt="Industrial Steel Structure"
+            />
+            <div class="project-overlay">
+              <span class="proj-tag">Steel Structure</span>
+              <h3>Addis Industrial Warehouse Complex</h3>
+              <p>12,000 sqm structural steel framework. Completed ahead of schedule.</p>
+              <div class="proj-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Addis Ababa</span>
+                <span><i class="fas fa-calendar"></i> 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1567604130959-7a67b9ce0a9c?w=700&q=80&auto=format&fit=crop"
+              alt="Metal Gates"
+            />
+            <div class="project-overlay">
+              <span class="proj-tag">Gates &amp; Doors</span>
+              <h3>Grand Security Gates — Bole District</h3>
+              <p>Custom fabricated sliding security gates for commercial complex.</p>
+              <div class="proj-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Bole, Addis</span>
+                <span><i class="fas fa-calendar"></i> 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3">
+          <div class="project-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=700&q=80&auto=format&fit=crop"
+              alt="Steel Fabrication"
+            />
+            <div class="project-overlay">
+              <span class="proj-tag">Fabrication</span>
+              <h3>Modular Steel Staircases — High-Rise</h3>
+              <p>24-floor modular steel staircase system, precision-engineered and installed.</p>
+              <div class="proj-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Kazanchis</span>
+                <span><i class="fas fa-calendar"></i> 2022</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80&auto=format&fit=crop"
+              alt="Construction Metalwork"
+            />
+            <div class="project-overlay">
+              <span class="proj-tag">Construction</span>
+              <h3>Rebar &amp; Formwork — Hospital Project</h3>
+              <p>Full rebar and metal formwork supply and installation for 400-bed hospital.</p>
+              <div class="proj-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Hawassa</span>
+                <span><i class="fas fa-calendar"></i> 2022</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3 card-featured-2">
+          <div class="project-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=900&q=85&auto=format&fit=crop"
+              alt="Bridge Steel Work"
+            />
+            <div class="project-overlay">
+              <span class="proj-tag">Steel Structures</span>
+              <h3>Pedestrian Bridge — Steel Span</h3>
+              <p>60-meter pedestrian steel bridge fabricated and installed for Oromia municipality.</p>
+              <div class="proj-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Adama</span>
+                <span><i class="fas fa-calendar"></i> 2021</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="projects-cta reveal-up">
+        <p>Have a project in mind?</p>
+        <a href="#contact" class="btn-primary">
+          <span>Let's Build It</span>
+          <i class="fas fa-hard-hat"></i>
+          <div class="btn-spark"></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS STRIP ===== -->
+  <section class="process-strip section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag mono-text">// 04 — HOW WE WORK</span>
+        <h2 class="section-title">Our <span class="text-accent">Process</span></h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal-up delay-1">
+          <div class="step-icon"><i class="fas fa-comments"></i></div>
+          <div class="step-num">01</div>
+          <h4>Consultation</h4>
+          <p>We understand your project requirements, site conditions, and delivery expectations.</p>
+        </div>
+        <div class="process-arrow reveal-up delay-1"><i class="fas fa-chevron-right"></i></div>
+        <div class="process-step reveal-up delay-2">
+          <div class="step-icon"><i class="fas fa-drafting-compass"></i></div>
+          <div class="step-num">02</div>
+          <h4>Engineering</h4>
+          <p>CAD drawings, material specs, and engineering calculations prepared and approved.</p>
+        </div>
+        <div class="process-arrow reveal-up delay-2"><i class="fas fa-chevron-right"></i></div>
+        <div class="process-step reveal-up delay-3">
+          <div class="step-icon"><i class="fas fa-hammer"></i></div>
+          <div class="step-num">03</div>
+          <h4>Fabrication</h4>
+          <p>Master craftsmen execute with precision in our ISO-grade fabrication workshop.</p>
+        </div>
+        <div class="process-arrow reveal-up delay-3"><i class="fas fa-chevron-right"></i></div>
+        <div class="process-step reveal-up delay-4">
+          <div class="step-icon"><i class="fas fa-truck-fast"></i></div>
+          <div class="step-num">04</div>
+          <h4>Delivery &amp; Install</h4>
+          <p>On-time delivery and professional on-site installation with final QA inspection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag mono-text">// 05 — CONTACT</span>
+        <h2 class="section-title">Start Your <span class="text-accent">Project</span></h2>
+        <p class="section-sub">Ready to bring your vision to life in steel? Reach out and our engineering team will respond within 24 hours.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <h4>Headquarters</h4>
+              <p>Addis Ababa Industrial Zone,<br/>Akaki-Kality, Ethiopia</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+251 911 000 000<br/>+251 912 000 000</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>info@agengineering.et<br/>projects@agengineering.et</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon–Sat: 7:30 AM – 6:00 PM<br/>Sunday: Emergency only</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required/>
+                <span class="field-focus-bar"></span>
+                <span class="field-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+                <span class="field-focus-bar"></span>
+                <span class="field-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+251 9XX XXX XXX"/>
+                <span class="field-focus-bar"></span>
+              </div>
+              <div class="form-group">
+                <label for="service">Service Required *</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service...</option>
+                  <option value="welding">Precision Welding</option>
+                  <option value="fabrication">Metal Fabrication</option>
+                  <option value="structures">Steel Structures</option>
+                  <option value="gates">Gates &amp; Doors</option>
+                  <option value="construction">Construction Metalwork</option>
+                  <option value="custom">Custom Design &amp; Install</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="field-focus-bar"></span>
+                <span class="field-error" id="serviceError"></span>
+              </div>
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Describe your project — dimensions, materials, timeline, location..." required></textarea>
+              <span class="field-focus-bar"></span>
+              <span class="field-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+              <span id="btnText">Send Inquiry</span>
+              <i class="fas fa-paper-plane" id="btnIcon"></i>
+              <div class="btn-spark"></div>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-circle-check"></i>
+              <span>Message received! We'll contact you within 24 hours.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-bracket">[</span>
+            <span class="logo-ag">A<span class="logo-amp">&amp;</span>G</span>
+            <span class="logo-text">ENGINEERING</span>
+            <span class="logo-plc">PLC</span>
+            <span class="logo-bracket">]</span>
+          </a>
+          <p>Ethiopia's premier industrial metal works company. Precision engineering, world-class fabrication, built to last generations.</p>
+          <div class="footer-cert">
+            <span><i class="fas fa-certificate"></i> ISO Certified</span>
+            <span><i class="fas fa-award"></i> Licensed Contractor</span>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Precision Welding</a></li>
+            <li><a href="#services">Metal Fabrication</a></li>
+            <li><a href="#services">Steel Structures</a></li>
+            <li><a href="#services">Gates &amp; Doors</a></li>
+            <li><a href="#services">Construction Metal</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">News</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h5>Contact</h5>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Akaki-Kality, Addis Ababa</li>
+            <li><i class="fas fa-phone"></i> +251 911 000 000</li>
+            <li><i class="fas fa-envelope"></i> info@agengineering.et</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 A &amp; G Engineering PLC. All rights reserved.</p>
+        <p class="mono-text footer-tag">// FORGED IN ETHIOPIA · BUILT FOR THE WORLD</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
